@@ -1,0 +1,3 @@
+Welcome to the tic_tac_toe wiki!
+
+The finished program "work.py":https://github.com/lxk1066/tic_tac_toe/blob/master/work/
